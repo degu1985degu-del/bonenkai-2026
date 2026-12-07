@@ -5,6 +5,8 @@ window.PRIZES_FALLBACK = {
   "items": [
     {
       "no": 1,
+      "entryTickets": 8,
+      "entryPeople": 6,
       "category": "Apple",
       "name": "AirPods 5",
       "qty": 3,
@@ -22,6 +24,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 2,
+      "entryTickets": 9,
+      "entryPeople": 4,
       "category": "家電",
       "name": "象印 スチーム式加湿器",
       "model": "EE-DG50",
@@ -36,6 +40,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 3,
+      "entryTickets": 9,
+      "entryPeople": 5,
       "category": "オーディオ",
       "name": "HUAWEI FreeClip 2",
       "model": "T0027",
@@ -50,6 +56,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 4,
+      "entryTickets": 18,
+      "entryPeople": 12,
       "category": "Apple",
       "name": "AirPods Pro 3",
       "qty": 3,
@@ -67,6 +75,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 5,
+      "entryTickets": 36,
+      "entryPeople": 19,
       "category": "家電",
       "name": "Dyson HushJet 空気清浄機",
       "qty": 5,
@@ -81,6 +91,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 6,
+      "entryTickets": 36,
+      "entryPeople": 11,
       "category": "家電",
       "name": "シャープ ヘルシオ ホットクック",
       "model": "KN-HW16K",
@@ -95,6 +107,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 7,
+      "entryTickets": 23,
+      "entryPeople": 11,
       "category": "Apple",
       "name": "Apple Watch Series 12",
       "qty": 3,
@@ -112,6 +126,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 8,
+      "entryTickets": 41,
+      "entryPeople": 19,
       "category": "家電",
       "name": "デロンギ マグニフィカ スタート 全自動コーヒーマシン",
       "model": "ECAM22020",
@@ -126,6 +142,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 9,
+      "entryTickets": 95,
+      "entryPeople": 38,
       "category": "家電",
       "name": "象印 圧力IH炊飯ジャー 炎舞炊き",
       "model": "NW-NC10",
@@ -140,6 +158,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 10,
+      "entryTickets": 62,
+      "entryPeople": 28,
       "category": "Apple",
       "name": "iPad mini",
       "qty": 3,
@@ -157,6 +177,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 11,
+      "entryTickets": 36,
+      "entryPeople": 23,
       "category": "Apple",
       "name": "Mac mini",
       "qty": 3,
@@ -173,6 +195,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 12,
+      "entryTickets": 16,
+      "entryPeople": 10,
       "category": "特賞",
       "awardLabel": "特賞①",
       "name": "MacBook Air 13インチ",
@@ -192,6 +216,8 @@ window.PRIZES_FALLBACK = {
     },
     {
       "no": 13,
+      "entryTickets": 31,
+      "entryPeople": 17,
       "category": "特賞",
       "awardLabel": "特賞②",
       "name": "MacBook Pro 14インチ",

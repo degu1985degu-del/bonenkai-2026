@@ -29,6 +29,8 @@
       if (!item || typeof item.name !== 'string' || !item.name.trim()
         || !categories.has(item.category)
         || !Number.isSafeInteger(item.qty) || item.qty < 1
+        || !Number.isSafeInteger(item.entryTickets) || item.entryTickets < 0
+        || !Number.isSafeInteger(item.entryPeople) || item.entryPeople < 0 || item.entryPeople > item.entryTickets
         || (item.awardLabel !== undefined && typeof item.awardLabel !== 'string')
         || (item.model !== undefined && typeof item.model !== 'string')
         || (item.color !== undefined && typeof item.color !== 'string')
@@ -302,7 +304,8 @@
       row.append(
         element('span', 'draw-order-no', String(order).padStart(2, '0')),
         element('span', 'draw-order-name', item.awardLabel ? `${item.awardLabel} ${item.name}` : item.name),
-        element('span', 'draw-order-qty', `${item.qty}本`)
+        element('span', 'draw-order-qty', `${item.qty}本`),
+        element('span', 'draw-order-entries', `応募 ${item.entryTickets}枚・${item.entryPeople}人`)
       );
       return row;
     }));

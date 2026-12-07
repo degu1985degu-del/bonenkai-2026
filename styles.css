@@ -242,10 +242,11 @@ h2 { font-weight: 550; font-size: 37.1px; line-height: 1.6; letter-spacing: -.02
 .draw-order-title { font-size: 19.8px; font-weight: 550; letter-spacing: .08em; text-align: center; }
 .draw-order-intro { font-size: 14px; color: #a3a792; text-align: center; margin-top: 10px; line-height: 1.8; }
 .draw-order-list { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(7, auto); grid-auto-flow: column; gap: 0 28px; }
-.draw-order-item { display: flex; align-items: baseline; gap: 14px; padding: 11px 2px; border-bottom: 1px solid #b5a16d26; font-size: 13.8px; }
+.draw-order-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-content: start; align-items: baseline; gap: 4px 14px; padding: 11px 2px; border-bottom: 1px solid #b5a16d26; font-size: 13.8px; }
 .draw-order-no { color: #ccb681; font-size: 14px; letter-spacing: .12em; min-width: 2em; }
-.draw-order-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.draw-order-name { overflow-wrap: anywhere; }
 .draw-order-qty { color: #ddc38a; font-size: 14px; white-space: nowrap; }
+.draw-order-entries { grid-column: 2 / -1; color: var(--muted); font-size: 12.7px; }
 .draw-order-item.is-special .draw-order-name { color: #ddc38a; }
 .draw-order-note { font-size: 11.4px; color: #9da18e; margin-top: 18px; text-align: center; }
 @media (max-width: 760px) {
@@ -468,8 +469,15 @@ h2 { font-weight: 550; font-size: 37.1px; line-height: 1.6; letter-spacing: -.02
 .draw-steps .flow-step { padding: 0 20px; border-left: 1px solid var(--border); }
 .draw-steps .flow-step:first-child { padding-left: 0; border-left: 0; }
 .draw-tip { margin-top: 20px; font-size: 14.9px; color: var(--gold-soft); }
-.draw-rules { border: 1px solid var(--border); padding: 20px 24px; margin-top: 20px; }
-.draw-rules h4 { font-size: 16.1px; font-weight: 550; margin-bottom: 10px; }
+.draw-rules, .draw-method { border: 1px solid var(--border); padding: 20px 24px; margin-top: 20px; }
+.draw-rules h4, .draw-method h4 { font-size: 16.1px; font-weight: 550; margin-bottom: 10px; }
+.draw-method p { color: var(--muted); font-size: 14.9px; line-height: 2; }
+.draw-method p + p { margin-top: 8px; }
+.draw-method dl { margin: 16px 0 0; font-size: 13.8px; line-height: 1.8; }
+.draw-method dt { color: var(--gold-soft); }
+.draw-method dd { margin: 0; }
+.draw-method dd + dt { margin-top: 8px; }
+.draw-method code { font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
 .draw-rules ul, .ticket-notes { margin: 0; padding-left: 1.2em; font-size: 14.9px; line-height: 2; color: var(--muted); }
 .draw-rules strong { color: #f3eee2; font-weight: 650; }
 .ticket-summary { display: flex; gap: 48px; margin-bottom: 4px; padding: 24px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
