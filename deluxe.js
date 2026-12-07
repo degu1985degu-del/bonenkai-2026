@@ -94,10 +94,6 @@
     io ? io.observe(order) : order.classList.add('fx-on');
   }
 
-  /* ---- special card shine ---- */
-  const addShine = () => document.querySelectorAll('.secret-card:not([data-fx])').forEach((c) => { c.dataset.fx = '1'; const s = document.createElement('span'); s.className = 'fx-shine'; s.setAttribute('aria-hidden', 'true'); c.append(s); });
-  addShine(); const sp = document.querySelector('#special-prizes'); if (sp) new MutationObserver(addShine).observe(sp, { childList: true });
-
   /* ---- card tilt (PCのみ) ---- */
   if (fine) {
     let pending = null;

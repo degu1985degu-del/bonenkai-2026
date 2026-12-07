@@ -39,13 +39,5 @@
     background: linear-gradient(115deg, transparent 35%, #fff6dc55 50%, transparent 65%); transform: translateX(-120%); }
   .fx .prize-card:hover .prize-visual { box-shadow: 0 14px 40px #0008, 0 0 0 1px #dfc48655; }
   .fx .prize-card:hover .prize-visual::after { transform: translateX(120%); transition: transform .9s ease; }
-
-  /* special "?" card pulse & shine */
-  .fx .secret-card { animation: fx-pulse 3.2s ease-in-out infinite; }
-  @keyframes fx-pulse { 0%, 100% { box-shadow: 0 0 0 #dfc48600; } 50% { box-shadow: 0 0 38px #dfc4863a, inset 0 0 26px #dfc48614; } }
-  .fx .secret-card .gift-question { display: inline-block; animation: fx-q 2.4s ease-in-out infinite; }
-  @keyframes fx-q { 0%, 100% { transform: scale(1); text-shadow: 0 0 0 #fff0; } 50% { transform: scale(1.12); text-shadow: 0 0 18px #f5dc9f; } }
-  .fx .secret-card > .fx-shine { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 40%, #fff3d02e 50%, transparent 60%); background-size: 300% 100%; animation: fx-shine 4.5s ease-in-out infinite; }
-  @keyframes fx-shine { 0%, 40% { background-position: 150% 0; } 100% { background-position: -50% 0; } }
 }
 @media (prefers-reduced-motion: reduce) { .fx-canvas { display: none; } }
