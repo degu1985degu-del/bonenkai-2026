@@ -149,7 +149,10 @@
     if (!isSpecial(item)) {
       if (item.model) info.append(element('p', 'prize-model', item.model));
       if (item.color) info.append(element('p', 'prize-color', `カラー：${item.color}`));
-      if (item.price) info.append(element('p', 'prize-price', `参考価格 ¥${item.price.toLocaleString('ja-JP')}（税込）`));
+    }
+    // 参考価格は特賞にも出す（2026-12-10 DEG依頼。MacBook 2本の定価を掲載）
+    if (item.price) info.append(element('p', 'prize-price', `参考価格 ¥${item.price.toLocaleString('ja-JP')}（税込）`));
+    if (!isSpecial(item)) {
       if (Array.isArray(item.specs) && item.specs.length) {
         const specs = element('ul', 'prize-specs');
         specs.append(...item.specs.map((spec) => element('li', '', spec)));
