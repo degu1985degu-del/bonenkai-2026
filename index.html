@@ -16,6 +16,7 @@
   <script src="prizes-fallback.js" defer></script>
   <script src="app.js" defer></script>
   <link rel="stylesheet" href="deluxe.css">
+  <link rel="stylesheet" href="survey.css">
   <script src="deluxe.js" defer></script>
 </head>
 <body>
@@ -28,6 +29,7 @@
     <nav aria-label="メインナビゲーション">
       <a href="#lottery">タワマン抽選とは</a>
       <a href="#special">特賞</a>
+      <a class="nav-survey" href="#survey">アンケート結果</a>
       <a class="nav-cta" href="#lineup">景品を見る <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -155,6 +157,95 @@
         <p class="draw-order-note">※ 順番・内容は変更になる場合があります。</p>
       </div>
     </section>
+
+    <!-- survey:start -->
+    <section class="section survey-section" id="survey" aria-labelledby="survey-heading">
+      <div class="section-heading reveal"><div><p class="eyebrow section-kicker"><span>04</span> COMMUNITY SURVEY</p><h2 id="survey-heading">みんなの2026年を、<br><span class="gold-text">数字で見る。</span></h2></div><p class="section-intro">一般抽選枠のアンケートに答えてくれた<br><strong class="survey-total">435人</strong>の集計です。<br>12/11 16:45 時点の途中経過です。<br>21:30 の締切後に、最終結果へ更新します。</p></div>
+      <div class="survey-grid">
+        <article class="survey-card survey-card--wide">
+          <h3>今年の戦績は？</h3>
+          <p class="survey-legend"><span class="plus"><i aria-hidden="true"></i>プラス <b>50%</b></span><span class="even"><i aria-hidden="true"></i>トントン <b>16%</b></span><span class="minus"><i aria-hidden="true"></i>マイナス <b>34%</b></span></p>
+          <ul class="survey-bars">
+            <li class="plus"><span class="survey-label">＋1億円以上</span><span class="survey-track" aria-hidden="true"><i style="width:6.0%"></i></span><span class="survey-value"><b>5</b>人<small>1%</small></span></li>
+            <li class="plus"><span class="survey-label">＋1,000万円以上</span><span class="survey-track" aria-hidden="true"><i style="width:59.0%"></i></span><span class="survey-value"><b>49</b>人<small>11%</small></span></li>
+            <li class="plus"><span class="survey-label">＋100万円以上</span><span class="survey-track" aria-hidden="true"><i style="width:100.0%"></i></span><span class="survey-value"><b>83</b>人<small>19%</small></span></li>
+            <li class="plus"><span class="survey-label">プラス（100万円未満）</span><span class="survey-track" aria-hidden="true"><i style="width:98.8%"></i></span><span class="survey-value"><b>82</b>人<small>19%</small></span></li>
+            <li class="even"><span class="survey-label">トントン</span><span class="survey-track" aria-hidden="true"><i style="width:81.9%"></i></span><span class="survey-value"><b>68</b>人<small>16%</small></span></li>
+            <li class="minus"><span class="survey-label">マイナス（100万円未満）</span><span class="survey-track" aria-hidden="true"><i style="width:77.1%"></i></span><span class="survey-value"><b>64</b>人<small>15%</small></span></li>
+            <li class="minus"><span class="survey-label">−100万円以上</span><span class="survey-track" aria-hidden="true"><i style="width:62.7%"></i></span><span class="survey-value"><b>52</b>人<small>12%</small></span></li>
+            <li class="minus"><span class="survey-label">−1,000万円以上</span><span class="survey-track" aria-hidden="true"><i style="width:38.6%"></i></span><span class="survey-value"><b>32</b>人<small>7%</small></span></li>
+          </ul>
+        </article>
+        <article class="survey-card">
+          <h3>AIに毎月いくら払ってる？</h3>
+          <ul class="survey-bars">
+            <li><span class="survey-label">0円</span><span class="survey-track" aria-hidden="true"><i style="width:54.6%"></i></span><span class="survey-value"><b>83</b>人<small>19%</small></span></li>
+            <li><span class="survey-label">5,000円まで</span><span class="survey-track" aria-hidden="true"><i style="width:100.0%"></i></span><span class="survey-value"><b>152</b>人<small>35%</small></span></li>
+            <li><span class="survey-label">1万円まで</span><span class="survey-track" aria-hidden="true"><i style="width:51.3%"></i></span><span class="survey-value"><b>78</b>人<small>18%</small></span></li>
+            <li><span class="survey-label">3万円まで</span><span class="survey-track" aria-hidden="true"><i style="width:44.1%"></i></span><span class="survey-value"><b>67</b>人<small>15%</small></span></li>
+            <li><span class="survey-label">5万円まで</span><span class="survey-track" aria-hidden="true"><i style="width:23.0%"></i></span><span class="survey-value"><b>35</b>人<small>8%</small></span></li>
+            <li><span class="survey-label">10万円まで</span><span class="survey-track" aria-hidden="true"><i style="width:9.2%"></i></span><span class="survey-value"><b>14</b>人<small>3%</small></span></li>
+            <li><span class="survey-label">10万円超</span><span class="survey-track" aria-hidden="true"><i style="width:3.9%"></i></span><span class="survey-value"><b>6</b>人<small>1%</small></span></li>
+          </ul>
+        </article>
+        <article class="survey-card">
+          <h3>AIで儲けられてる？</h3>
+          <ul class="survey-bars">
+            <li><span class="survey-label">儲かっている</span><span class="survey-track" aria-hidden="true"><i style="width:25.3%"></i></span><span class="survey-value"><b>47</b>人<small>11%</small></span></li>
+            <li><span class="survey-label">AI代の元は取れた</span><span class="survey-track" aria-hidden="true"><i style="width:36.0%"></i></span><span class="survey-value"><b>67</b>人<small>15%</small></span></li>
+            <li><span class="survey-label">まだ赤字</span><span class="survey-track" aria-hidden="true"><i style="width:72.6%"></i></span><span class="survey-value"><b>135</b>人<small>31%</small></span></li>
+            <li><span class="survey-label">儲けには使っていない</span><span class="survey-track" aria-hidden="true"><i style="width:100.0%"></i></span><span class="survey-value"><b>186</b>人<small>43%</small></span></li>
+          </ul>
+        </article>
+        <article class="survey-card">
+          <h3>JPYC祭りは乗れましたか？</h3>
+          <ul class="survey-bars">
+            <li><span class="survey-label">乗れて儲かった</span><span class="survey-track" aria-hidden="true"><i style="width:59.8%"></i></span><span class="survey-value"><b>134</b>人<small>31%</small></span></li>
+            <li><span class="survey-label">乗ったけど損した</span><span class="survey-track" aria-hidden="true"><i style="width:2.7%"></i></span><span class="survey-value"><b>6</b>人<small>1%</small></span></li>
+            <li><span class="survey-label">気づいたけど乗れなかった</span><span class="survey-track" aria-hidden="true"><i style="width:100.0%"></i></span><span class="survey-value"><b>224</b>人<small>51%</small></span></li>
+            <li><span class="survey-label">知らなかった</span><span class="survey-track" aria-hidden="true"><i style="width:31.7%"></i></span><span class="survey-value"><b>71</b>人<small>16%</small></span></li>
+          </ul>
+        </article>
+        <article class="survey-card">
+          <h3>ジカンホとジョブンホの意味わかる？</h3>
+          <ul class="survey-bars">
+            <li><span class="survey-label">両方わかる</span><span class="survey-track" aria-hidden="true"><i style="width:100.0%"></i></span><span class="survey-value"><b>275</b>人<small>63%</small></span></li>
+            <li><span class="survey-label">片方だけわかる</span><span class="survey-track" aria-hidden="true"><i style="width:11.3%"></i></span><span class="survey-value"><b>31</b>人<small>7%</small></span></li>
+            <li><span class="survey-label">わからない</span><span class="survey-track" aria-hidden="true"><i style="width:46.9%"></i></span><span class="survey-value"><b>129</b>人<small>30%</small></span></li>
+          </ul>
+        </article>
+        <article class="survey-card">
+          <h3>年齢は？</h3>
+          <ul class="survey-bars">
+            <li><span class="survey-label">10代</span><span class="survey-track" aria-hidden="true"><i style="width:1.5%"></i></span><span class="survey-value"><b>3</b>人<small>1%未満</small></span></li>
+            <li><span class="survey-label">20代</span><span class="survey-track" aria-hidden="true"><i style="width:37.7%"></i></span><span class="survey-value"><b>77</b>人<small>18%</small></span></li>
+            <li><span class="survey-label">30代</span><span class="survey-track" aria-hidden="true"><i style="width:100.0%"></i></span><span class="survey-value"><b>204</b>人<small>47%</small></span></li>
+            <li><span class="survey-label">40代</span><span class="survey-track" aria-hidden="true"><i style="width:64.7%"></i></span><span class="survey-value"><b>132</b>人<small>30%</small></span></li>
+            <li><span class="survey-label">50代</span><span class="survey-track" aria-hidden="true"><i style="width:9.3%"></i></span><span class="survey-value"><b>19</b>人<small>4%</small></span></li>
+            <li><span class="survey-label">60代以上</span><span class="survey-track" aria-hidden="true"><i style="width:0.0%"></i></span><span class="survey-value"><b>0</b>人<small>0%</small></span></li>
+          </ul>
+        </article>
+        <article class="survey-card">
+          <h3>どんな人が答えた？</h3>
+          <div class="survey-split"><p><span>既婚 <b>235</b>人<small>54%</small></span><span>独身 <b>200</b>人<small>46%</small></span></p><div aria-hidden="true"><i style="flex:235"></i><i style="flex:200"></i></div></div>
+          <div class="survey-split"><p><span>有職 <b>333</b>人<small>77%</small></span><span>無職 <b>102</b>人<small>23%</small></span></p><div aria-hidden="true"><i style="flex:333"></i><i style="flex:102"></i></div></div>
+        </article>
+      </div>
+      <p class="survey-note">※ 回答は自己申告です。個人の回答は公開しません。<br>※ 割合は回答者全員に対するものです。四捨五入のため、合計が100%にならないことがあります。</p>
+    </section>
+    <script>
+      if (location.hash === '#survey') {
+        const target = document.getElementById('survey');
+        const align = () => target.scrollIntoView({ behavior: 'instant', block: 'start' });
+        const watcher = 'ResizeObserver' in window ? new ResizeObserver(align) : null;
+        const stop = () => { watcher?.disconnect(); removeEventListener('load', align); };
+        watcher?.observe(document.getElementById('main'));
+        addEventListener('load', align);
+        ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(type => addEventListener(type, stop, { once: true, passive: true }));
+        setTimeout(stop, 6000);
+      }
+    </script>
+    <!-- survey:end -->
 
     <section class="thanks-section" aria-labelledby="thanks-heading">
       <div class="thanks-decoration" aria-hidden="true">✳</div>

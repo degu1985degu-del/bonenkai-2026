@@ -1,0 +1,45 @@
+/* アンケート結果（2026-12-11）。この章だけの見た目。生成元: DEG-Workspace deliverables/bonenkai-2026/survey-results/make_lp_section.py */
+.survey-section { border-top: 1px solid var(--border); }
+.survey-total { color: var(--gold); font-size: 22px; letter-spacing: .02em; }
+.survey-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.survey-card { padding: 30px 32px 28px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; min-width: 0; }
+.survey-card--wide { grid-column: 1 / -1; }
+.survey-card h3 { font-size: 20px; font-weight: 650; letter-spacing: .03em; line-height: 1.5; margin-bottom: 18px; }
+.survey-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 13px; }
+.survey-bars li { display: grid; grid-template-columns: 12.2em minmax(0, 1fr) 7.6em; align-items: center; gap: 12px; font-size: 14.5px; }
+.survey-label { line-height: 1.4; letter-spacing: -.01em; }
+.survey-track { height: 14px; border-left: 1px solid #ffffff3d; }
+.survey-track i { display: block; height: 100%; min-width: 0; border-radius: 0 4px 4px 0; background: var(--gold); }
+.survey-value { white-space: nowrap; text-align: right; font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.survey-value b { font-size: 18px; font-weight: 650; color: var(--text); margin-right: 2px; }
+.survey-value small { display: inline-block; min-width: 3.4em; margin-left: 5px; font-size: 12.5px; }
+.survey-legend { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: -4px 0 20px; font-size: 14.5px; color: var(--muted); }
+.survey-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; }
+.survey-legend b { color: var(--text); font-size: 19px; margin-left: 3px; }
+.survey-section .plus i { background: #e66767; }
+.survey-section .even i { background: #8f948a; }
+.survey-section .minus i { background: #4a90e2; }
+.survey-split + .survey-split { margin-top: 26px; }
+.survey-split p { display: flex; justify-content: space-between; font-size: 14.5px; margin-bottom: 9px; }
+.survey-split b { font-size: 20px; margin-left: 4px; }
+.survey-split small { color: var(--muted); margin-left: 7px; font-size: 12.5px; }
+.survey-split div { display: flex; gap: 2px; height: 14px; }
+.survey-split i { background: var(--gold); border-radius: 4px 0 0 4px; }
+.survey-split i + i { background: #6d6650; border-radius: 0 4px 4px 0; }
+.survey-note { margin-top: 26px; color: var(--muted); font-size: 12.7px; line-height: 2; }
+@media (max-width: 900px) { .survey-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
+/* 狭い画面では、メニューは「アンケート結果」と「景品を見る」だけを出す */
+@media (max-width: 760px) {
+  .site-header nav > a.nav-survey { display: block; white-space: nowrap; font-size: 12.7px; }
+  .site-header nav { gap: 14px; }
+  .site-header nav .nav-cta { white-space: nowrap; }
+}
+@media (max-width: 480px) { .site-header nav .nav-cta span { display: none; } .site-header nav .nav-cta { padding: 10px 11px; } }
+@media (max-width: 600px) {
+  .survey-card { padding: 24px 20px 22px; }
+  .survey-bars { gap: 15px; }
+  .survey-bars li { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; }
+  .survey-label { grid-column: 1; grid-row: 1; }
+  .survey-value { grid-column: 2; grid-row: 1; }
+  .survey-track { grid-column: 1 / -1; grid-row: 2; height: 12px; }
+}
