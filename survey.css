@@ -1,4 +1,4 @@
-/* アンケート結果（2026-12-11）。この章だけの見た目。生成元: DEG-Workspace deliverables/bonenkai-2026/survey-results/make_lp_section.py */
+/* アンケート結果（2026-12-11）。この章だけの見た目 */
 .survey-section { border-top: 1px solid var(--border); }
 .survey-total { color: var(--gold); font-size: 22px; letter-spacing: .02em; }
 .survey-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
